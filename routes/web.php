@@ -1,7 +1,7 @@
 <?php
 
-use App\Http\Controllers\Auth\GoogleLoginController;
 use App\Http\Controllers\AkunController;
+use App\Http\Controllers\Auth\GoogleLoginController;
 use App\Http\Controllers\DashboardController;
 use App\Http\Controllers\EventController;
 use App\Http\Controllers\HomeController;
