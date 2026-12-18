@@ -24,4 +24,16 @@ class Registration extends Model
         'kategori_lari',
         'level_pengalaman',
     ];
+
+    protected static function booted(): void
+    {
+        // Setiap pendaftaran baru dicatat ke feed publik (tanpa data pribadi) untuk Supabase Realtime.
+        static::created(function (self $registration): void {
+            RegistrationFeed::create([
+                'registration_id' => $registration->id,
+                'display_name' => RegistrationFeed::displayNameFor($registration->name),
+                'kategori_lari' => $registration->kategori_lari,
+            ]);
+        });
+    }
 }

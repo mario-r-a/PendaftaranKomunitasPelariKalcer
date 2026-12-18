@@ -41,6 +41,11 @@ class HandleInertiaRequests extends Middleware
             'auth' => [
                 'user' => $request->user(),
             ],
+            // Publishable key memang boleh terlihat di browser; keamanannya dijaga RLS di database.
+            'supabase' => config('services.supabase.url') && config('services.supabase.publishable_key') ? [
+                'url' => config('services.supabase.url'),
+                'publishableKey' => config('services.supabase.publishable_key'),
+            ] : null,
             'sidebarOpen' => ! $request->hasCookie('sidebar_state') || $request->cookie('sidebar_state') === 'true',
         ];
     }

@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-label="Logo Pelari Kalcer">
+  <defs>
+    <g id="k">
+      <rect x="34" y="18" width="22" height="92" rx="5"/>
+      <path d="M52 64 84 18h28L74 70Z" stroke-linejoin="round"/>
+      <path d="M58 60 114 110H82L50 82Z" stroke-linejoin="round"/>
+    </g>
+  </defs>
+  <g transform="skewX(-9) translate(13 0)">
+    <use href="#k" fill="#34200F" stroke="#34200F" stroke-width="12" stroke-linejoin="round"/>
+    <use href="#k" fill="#FF8A1F"/>
+  </g>
+  <g stroke="#34200F" stroke-width="7" stroke-linecap="round">
+    <path d="M8 44H22"/><path d="M5 64H18"/><path d="M9 84H24"/>
+  </g>
+</svg>
